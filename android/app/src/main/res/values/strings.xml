@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">OmniClip</string>
+    <string name="accessibility_service_description">Allows OmniClip to perform remote taps, swipes, and navigation actions from your Mac during wireless screen casting.</string>
+</resources>

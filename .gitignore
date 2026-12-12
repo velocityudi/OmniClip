@@ -1,0 +1,25 @@
+# macOS / Xcode / SwiftPM
+.DS_Store
+.swiftpm/
+macos/.build/
+macos/build/
+*.app/
+*.dSYM/
+
+# Android / Gradle
+android/.gradle/
+android/.kotlin/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+*.iml
+*.apk
+*.aab
+*.ap_
+*.dex
+*.jks
+*.keystore
+
+# Packaged distribution binaries (upload via GitHub Releases instead)
+dist/
